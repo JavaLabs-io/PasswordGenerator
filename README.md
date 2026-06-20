@@ -2,12 +2,6 @@
 
 A Java program that generates random passwords based on a user-specified length.
 
-## Why I Built This
-
-This project was built to practice working with strings, random number generation, and user input in Java.
-
-## How It Works
-
 1. The user enters the desired password length.
 2. The program selects random characters from a pool of:
    - Uppercase letters
